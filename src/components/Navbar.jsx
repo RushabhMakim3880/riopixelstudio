@@ -111,7 +111,7 @@ const Navbar = () => {
       <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
         <div className="nav-container">
           <div className="logo">
-            <img src="/Riopixel-Studio-Logo-for-web.webp" alt="Rio Pixel Studio" style={{ height: '36px', width: 'auto' }} />
+            <img src="/Riopixel-Studio-Logo-for-web.webp" alt="Rio Pixel Studio" style={{ height: '95px', width: 'auto' }} />
           </div>
 
           <ul className="nav-links">
